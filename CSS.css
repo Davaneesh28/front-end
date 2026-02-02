@@ -1,0 +1,47 @@
+.external{
+    color:rgb(0, 0, 0);
+}
+
+/* selectors 
+1.Universal selector */
+*{
+    background-color:bisque;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* 2.Element selector */
+p{
+    color: blueviolet;
+}
+
+/* 3.class selector*/
+.external{
+    color: black;
+}
+
+/* 4.id selector*/
+#id1{
+    color: yellowgreen;
+}
+
+/*5.group selector*/
+h3,h4,h5{
+    color: tomato;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: large;
+}
+
+/*6.attribute selector*/
+input[type="text"]{
+    border: 2px solid green
+}
+
+/*7.pseudo selector*/
+a:hover{
+    color: springgreen;
+}
+
+
+
+
