@@ -1,3 +1,7 @@
 1.check git version: git --version
 2.initialize git: git init
 3.add files: git add .
+4.commit: git commit -m "commit name"
+5.fot main branch: git branch -M main
+6.push the code: git remote add origin (repository link)
+7.git push -u origin main
